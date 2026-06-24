@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Садовская Анна Георгиевна | Учитель начальных классов</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>" type="image/svg+xml" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Nunito', 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f5f0e8 0%, #e8dfd3 100%);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    
+    :root {
+      --primary: #8B5E3C;
+      --primary-dark: #6B3E1C;
+      --secondary: #5A6B4A;
+      --accent: #C47A44;
+      --light-bg: #FFF9F0;
+      --card-bg: #FFFDF8;
+      --text-dark: #3A2C1F;
+      --text-muted: #7A6B5A;
+      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+      --shadow-hover: 0 15px 35px rgba(0,0,0,0.12);
+    }
+    
+    .btn-primary-custom {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 10px 28px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(139,94,60,0.2);
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .btn-primary-custom:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(139,94,60,0.3);
+      color: white;
+    }
+    
+    .btn-outline-custom {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      border-radius: 50px;
+      padding: 8px 24px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    .btn-outline-custom:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-2px);
+    }
+    
+    .btn-sm {
+      padding: 5px 16px;
+      font-size: 0.85rem;
+    }
+    
+    .btn-lg {
+      padding: 12px 36px;
+      font-size: 1.1rem;
+    }
+    
+    .navbar-custom {
+      background: var(--card-bg);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .navbar-brand {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    
+    .nav-link-custom {
+      color: var(--text-dark);
+      font-weight: 600;
+      margin: 0 8px;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    
+    .nav-link-custom:hover {
+      color: var(--primary);
+    }
+    
+    .hero-section {
+      background: linear-gradient(135deg, #E8DCC8 0%, #D4C5AE 100%);
+      padding: 70px 0;
+      border-radius: 0 0 50px 50px;
+      margin-bottom: 40px;
+    }
+    
+    .teacher-name {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+    }
+    
+    .teacher-title {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+    
+    .quote-card {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      border-radius: 30px;
+      padding: 35px;
+      color: white;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    
+    .quote-text {
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.6;
+    }
+    
+    .info-card {
+      background: var(--card-bg);
+      border-radius: 25px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+    
+    .info-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+    
+    .info-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+    }
+    
+    .info-list {
+      list-style: none;
+      padding: 0;
+    }
+    
+    .info-list li {
+      padding: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #f0e8dd;
+    }
+    
+    .info-list li i {
+      color: var(--accent);
+      width: 28px;
+      font-size: 1.2rem;
+    }
+    
+    .testimonial-card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: var(--shadow);
+      height: 100%;
+    }
+    
+    .testimonial-card .stars {
+      color: #f4b942;
+      font-size: 1.1rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    
+    .footer-custom {
+      background: #2C2418;
+      color: #d4c5ae;
+      padding: 40px 0 20px;
+      margin-top: 60px;
+    }
+    
+    @media (max-width: 768px) {
+      .teacher-name { font-size: 1.8rem; }
+      .hero-section { padding: 40px 0; }
+      .quote-text { font-size: 1rem; }
+    }
+    
+    .avatar-container {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    
+    .avatar-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    /* ===== СТИЛИ ДЛЯ ПРЕЗЕНТАЦИИ ===== */
+    .presentation-wrapper {
+      position: relative;
+      width: 100%;
+      min-height: 520px;
+      overflow: hidden;
+      border-radius: 25px;
+      background: #f5ede0;
+    }
+    
+    .slide-pres {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      min-height: 520px;
+      padding: 30px 35px;
+      opacity: 0;
+      transform: scale(0.95) translateY(15px);
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      pointer-events: none;
+      overflow-y: auto;
+      background: #FFFDF8;
+      border-radius: 25px;
+    }
+    
+    .slide-pres.active {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+      pointer-events: auto;
+    }
+    
+    .slide-pres::-webkit-scrollbar {
+      width: 4px;
+    }
+    .slide-pres::-webkit-scrollbar-track {
+      background: #f0e8dd;
+      border-radius: 10px;
+    }
+    .slide-pres::-webkit-scrollbar-thumb {
+      background: var(--primary);
+      border-radius: 10px;
+    }
+    
+    .slide-pres .section-label {
+      display: inline-block;
+      background: var(--primary);
+      color: white;
+      padding: 3px 16px;
+      border-radius: 50px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    
+    .slide-pres .school-header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    
+    .slide-pres .school-header .school-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+    }
+    
+    .slide-pres .school-header .school-sub {
+      font-size: 0.8rem;
+      color: #8B7A6A;
+    }
+    
+    .slide-pres .school-header .portfolio-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 5px 0;
+    }
+    
+    .slide-pres .teacher-name-pres {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      text-align: center;
+    }
+    
+    .slide-pres .essay-text {
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+    
+    .slide-pres .essay-text p {
+      margin-bottom: 8px;
+    }
+    
+    .slide-pres .qualities-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 8px 0;
+    }
+    
+    .slide-pres .qualities-grid .q-item {
+      background: #f5ede0;
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      text-align: center;
+      color: var(--text-dark);
+    }
+    
+    .slide-pres .qualities-grid .q-item i {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    
+    .slide-pres .edu-item {
+      display: flex;
+      gap: 12px;
+      padding: 10px 14px;
+      background: #f5ede0;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      align-items: center;
+    }
+    
+    .slide-pres .edu-item .icon-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+    
+    .slide-pres .edu-item .edu-content h6 {
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0;
+      font-size: 0.9rem;
+    }
+    
+    .slide-pres .edu-item .edu-content p {
+      color: #6B5A4A;
+      margin: 0;
+      font-size: 0.82rem;
+    }
+    
+    .slide-pres .credo-block {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      border-radius: 18px;
+      padding: 25px 30px;
+      text-align: center;
+      color: white;
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.6;
+    }
+    
+    .slide-pres .credo-block small {
+      display: block;
+      margin-top: 10px;
+      opacity: 0.8;
+      font-size: 0.9rem;
+      font-style: normal;
+    }
+    
+    .slide-pres .cert-table {
+      width: 100%;
+      font-size: 0.82rem;
+      border-collapse: collapse;
+    }
+    
+    .slide-pres .cert-table th {
+      background: var(--primary);
+      color: white;
+      padding: 8px 12px;
+      text-align: left;
+      font-weight: 600;
+    }
+    
+    .slide-pres .cert-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid #f0e8dd;
+    }
+    
+    .slide-pres .cert-table tr:nth-child(even) td {
+      background: #faf5ee;
+    }
+    
+    .slide-pres .stat-box {
+      background: #f5ede0;
+      border-radius: 12px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+    
+    .slide-pres .stat-box .number {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    
+    .slide-pres .stat-box .label {
+      color: #8B7A6A;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+    
+    .slide-pres .stat-box i {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    
+    /* Навигация презентации */
+    .pres-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    
+    .pres-nav .nav-btn-pres {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      font-size: 0.8rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .pres-nav .nav-btn-pres:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 12px rgba(107,79,58,0.3);
+    }
+    
+    .pres-nav .nav-btn-pres:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+      transform: none;
+    }
+    
+    .pres-nav .dots-pres {
+      display: flex;
+      gap: 5px;
+    }
+    
+    .pres-nav .dot-pres {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #d4c5ae;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+      padding: 0;
+    }
+    
+    .pres-nav .dot-pres.active {
+      background: var(--primary);
+      width: 22px;
+      border-radius: 10px;
+    }
+    
+    .pres-nav .counter-pres {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.75rem;
+      min-width: 36px;
+      text-align: center;
+    }
+    
+    /* ===== СТИЛИ ДЛЯ БЛОКОВ РЕСУРСОВ ===== */
+    .resource-block {
+      background: linear-gradient(135deg, #f5ede0, #e8ddd0);
+      border-radius: 20px;
+      padding: 35px 30px;
+      text-align: center;
+      border: 2px dashed var(--accent);
+      height: 100%;
+      transition: all 0.3s ease;
+    }
+    
+    .resource-block:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+    
+    .resource-block .resource-icon {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+    
+    .resource-block h3 {
+      color: var(--primary);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    
+    .resource-block p {
+      color: #6B5A4A;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+    
+    .btn-resource {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 32px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 4px 15px rgba(139,94,60,0.3);
+    }
+    
+    .btn-resource:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(139,94,60,0.4);
+      color: white;
+    }
+    
+    .btn-resource-green {
+      background: linear-gradient(135deg, #2d7d46, #4caf50);
+      box-shadow: 0 4px 15px rgba(45,125,70,0.3);
+    }
+    
+    .btn-resource-green:hover {
+      box-shadow: 0 8px 25px rgba(45,125,70,0.4);
+    }
+    
+    .resource-block .resource-footer {
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: #8B7A6A;
+    }
+    
+    @media (max-width: 768px) {
+      .presentation-wrapper { min-height: 560px; }
+      .slide-pres { padding: 18px 16px; min-height: 560px; }
+      .slide-pres .teacher-name-pres { font-size: 1.2rem; }
+      .slide-pres .essay-text { font-size: 0.8rem; }
+      .slide-pres .credo-block { font-size: 1rem; padding: 18px; }
+      .slide-pres .cert-table { font-size: 0.7rem; }
+      .slide-pres .cert-table th, 
+      .slide-pres .cert-table td { padding: 5px 8px; }
+      .slide-pres .qualities-grid { grid-template-columns: 1fr 1fr; }
+      .resource-block { padding: 25px 20px; }
+      .resource-block .resource-icon { font-size: 2.5rem; }
+      .btn-resource { padding: 10px 24px; font-size: 0.9rem; }
+    }
+    
+    @media (max-width: 480px) {
+      .presentation-wrapper { min-height: 600px; }
+      .slide-pres { padding: 12px 10px; min-height: 600px; }
+      .slide-pres .qualities-grid { grid-template-columns: 1fr; }
+      .slide-pres .school-header .portfolio-title { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Навигация -->
+<nav class="navbar-custom">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center flex-wrap">
+      <a href="#" class="navbar-brand">
+        <i class="fas fa-chalkboard-teacher me-2"></i>Садовская А.Г.
+      </a>
+      <div class="d-flex gap-3 align-items-center flex-wrap mt-2 mt-sm-0">
+        <a href="#home" class="nav-link-custom">Главная</a>
+        <a href="#about" class="nav-link-custom">Обо мне</a>
+        <a href="#resources" class="nav-link-custom">Ресурсы</a>
+        <a href="#contacts" class="nav-link-custom">Контакты</a>
+        <a href="https://t.me/tqLrsETbZ" target="_blank" class="btn-primary-custom" style="padding: 8px 20px;">
+          <i class="fab fa-telegram me-1"></i> Telegram
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero секция -->
+<section class="hero-section" id="home">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <div class="avatar-container">
+          <img src="C:\Users\Pizda\Desktop\Новая папка (5)\photo_2026-06-11_20-42-44.jpg" alt="Садовская Анна Георгиевна">
+        </div>
+        <h1 class="teacher-name">Садовская Анна Георгиевна</h1>
+        <div class="teacher-title">
+          <i class="fas fa-graduation-cap me-2"></i>Учитель начальных классов
+        </div>
+        <p style="font-size: 1.1rem; color: var(--text-dark);">
+          Добро пожаловать на мой образовательный портал! Здесь вы найдёте полезные материалы, 
+          разработки уроков и советы для успешного обучения младших школьников.
+        </p>
+      </div>
+      <div class="col-md-5">
+        <div class="quote-card">
+          <i class="fas fa-quote-left fa-2x mb-3 opacity-50"></i>
+          <p class="quote-text mb-0">
+            "Человек в XXI веке, который не будет уметь пользоваться ЭВМ, будет подобен человеку XX века, не умевшему ни читать, ни писать"
+          </p>
+          <small class="mt-3 d-block opacity-75">— Академик В. М. Глушков</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Обо мне - ПРЕЗЕНТАЦИЯ -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="info-card" style="padding: 20px;">
+      <h2 class="info-title text-center w-100" style="display:block;text-align:center;border-bottom:3px solid var(--accent);padding-bottom:10px;margin-bottom:15px;">
+        <i class="fas fa-user-graduate me-2"></i>Обо мне
+      </h2>
+      
+      <!-- Презентация -->
+      <div class="presentation-wrapper" id="presentationWrapper">
+        
+        <!-- ===== СЛАЙД 1 - ТИТУЛЬНЫЙ (Портфолио) ===== -->
+        <div class="slide-pres active" data-index="0">
+          <div class="school-header">
+            <div class="school-name">Управление по образованию спорту и туризму Воложинского райисполкома</div>
+            <div class="school-sub">Государственное учреждение образования</div>
+            <div class="school-name" style="font-size:1.1rem;">«Городьковская средняя школа»</div>
+            <div class="portfolio-title">Портфолио</div>
+            <div style="font-size:1rem;color:#8B7A6A;">учителя начальных классов</div>
+          </div>
+          <div class="teacher-name-pres">Садовской Анны Георгиевны</div>
+          <div style="text-align:center;margin-top:12px;">
+            <div style="width:80px;height:80px;border-radius:50%;overflow:hidden;border:3px solid var(--accent);margin:0 auto;">
+              <img src="C:\Users\Pizda\Desktop\Новая папка (5)\photo_2026-06-11_20-42-44.jpg" alt="Фото" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+          <div style="margin-top:10px;background:linear-gradient(135deg,var(--primary),var(--accent));color:white;border-radius:12px;padding:12px 18px;text-align:center;font-style:italic;font-size:0.9rem;">
+            <i class="fas fa-quote-left me-1"></i> "Каждый ребёнок — маленький цветочек, и от того, с какой теплотой, добротой, усердием растить зависит, как раскроется этот цветок"
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 2 - ЭССЕ (часть 1) ===== -->
+        <div class="slide-pres" data-index="1">
+          <span class="section-label"><i class="fas fa-pencil-alt me-1"></i> ЭССЕ</span>
+          <div style="font-size:1.1rem;font-weight:700;color:var(--primary);margin-bottom:5px;">Моя профессия – учитель начальных классов</div>
+          <div class="essay-text">
+            <p>На свете есть тысячи профессий, все они нужные и интересные. Но каждый человек должен выбрать ту, которая бы радовала его и приносила удовольствие. Выбор профессии – очень важный шаг. Он напоминает точку отправления в маршруте будущей жизни, и, чем удачнее сделан выбор, тем интереснее, насыщеннее и успешней будет жизненный путь.</p>
+            <p>Моя профессия – учитель начальных классов. Эта профессия заставляет меня забыть все проблемы, ощущать себя здоровой, энергичной и всегда находиться в мире сказочного детства.</p>
+            <p>Школа – удивительный мир! Ее обитатели – удивительные создания! Самая добрая, бескорыстная, доверчивая, чистая, простая душа ребенка вовлекает в общение и в желание работать с ним. При работе с детьми всегда кажется, что время летит незаметно. За все время работы в школе я еще ни разу не пожалела о выборе своей профессии.</p>
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 3 - ЭССЕ (часть 2) ===== -->
+        <div class="slide-pres" data-index="2">
+          <span class="section-label"><i class="fas fa-pencil-alt me-1"></i> ЭССЕ (продолжение)</span>
+          <div class="essay-text">
+            <p>Я рада, что я педагог начального образования! Ведь отдавать себя детям, понимать их, находить радость в общении с ними, верить в то, что каждый из них – личность, – вот основные составляющие, на мой взгляд, настоящего педагога.</p>
+            <p>Каждое утро я с радостью спешу к своим ученикам. С нетерпением жду их прихода. Ведь каждому нужно со мной поделиться, показать, какой они красивый рисунок нарисовали с мамой и папой, куда ходили на выходных и что там видели. А мне в свою очередь нужно сделать так, чтобы их день прошел насыщенным, интересным, познавательным.</p>
+            <p>Работая педагогом, понимаешь, что все дети индивидуальны, и ты, как педагог, должен найти ключик к каждому ребенку. А обмануть их невозможно. Они всегда и все увидят. Они сразу поймут, как ты к ним относишься: с любовью или без. И ответят тебе тем же.</p>
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 4 - ЭССЕ (часть 3) + Качества учителя ===== -->
+        <div class="slide-pres" data-index="3">
+          <span class="section-label"><i class="fas fa-pencil-alt me-1"></i> ЭССЕ (финал)</span>
+          <div class="essay-text">
+            <p>Для меня моя профессия - это возможность постоянно находиться в мире детства. Особо осознаёшь значимость профессии учителя, когда видишь распахнутые навстречу глаза детей, жадно ловящие каждое моё слово, мой взгляд и жест; глаза, готовые вместить в себя весь мир.</p>
+            <p>Учитель должен творчески работать, применять новые инновационные технологии в работе, быть энергичным, талантливым, коммуникабельным, молодым душой, создавать уют, тепло и комфорт каждому ребёнку, обладать высоким терпением.</p>
+            <p style="font-weight:600;color:var(--primary);">Необходимые качества современного учителя:</p>
+            <div class="qualities-grid">
+              <div class="q-item"><i class="fas fa-heart"></i> Терпеливость</div>
+              <div class="q-item"><i class="fas fa-smile"></i> Доброжелательность</div>
+              <div class="q-item"><i class="fas fa-handshake"></i> Толерантность</div>
+              <div class="q-item"><i class="fas fa-book"></i> Начитанность</div>
+              <div class="q-item"><i class="fas fa-brain"></i> Эрудированность</div>
+            </div>
+            <p style="font-size:0.8rem;color:#8B7A6A;margin-top:6px;">Дети заслуживают уважения, доверия и дружеского отношения.</p>
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 5 - ПРОДОЛЖЕНИЕ ЭССЕ ===== -->
+        <div class="slide-pres" data-index="4">
+          <span class="section-label"><i class="fas fa-pencil-alt me-1"></i> ЭССЕ (заключение)</span>
+          <div class="essay-text">
+            <p>Я стараюсь относиться к своим маленьким подопечным так, как я хотела бы, чтобы окружающие относились к моим детям. В своей работе я стремлюсь спланировать день так, чтобы детям некогда было скучать.</p>
+            <p>Мне приходится выступать в разных ролях: я для детей и учитель, который всё знает, всему учит, и товарищ по игре, и вторая мама, которая всё поймет и поможет в трудную минуту.</p>
+            <p>Я стараюсь быть для детей другом, к каждому найти свой подход, понять индивидуальность каждого, чтобы не только дать им новые знания о жизни, но и воспитать положительное отношение к окружающему их миру, к самому себе.</p>
+            <p>На уроках я использую самые разнообразные направления и формы, чтобы превратить работу в увлекательный творческий процесс и заинтересовать ребят.</p>
+            <div style="background:linear-gradient(135deg,var(--primary),var(--accent));color:white;border-radius:12px;padding:10px 15px;font-style:italic;font-size:0.8rem;margin-top:8px;">
+              <i class="fas fa-quote-left me-1"></i> "Наш важнейший педагогический инструмент — умение глубоко уважать человеческую личность в своём воспитаннике."<br>
+              <small style="opacity:0.8;">— В. А. Сухомлинский</small>
+            </div>
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 6 - ОБРАЗОВАНИЕ + СТАЖ ===== -->
+        <div class="slide-pres" data-index="5">
+          <span class="section-label"><i class="fas fa-graduation-cap me-1"></i> ОБРАЗОВАНИЕ</span>
+          <div style="font-weight:700;color:var(--primary);font-size:1.1rem;margin-bottom:8px;">Садовская Анна Георгиевна</div>
+          <div class="edu-item">
+            <div class="icon-circle"><i class="fas fa-university"></i></div>
+            <div class="edu-content">
+              <h6>Несвижский государственный педагогический колледж имени Я. Купалы</h6>
+              <p>Специальность: «Преподавание в начальных классах»</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="icon-circle"><i class="fas fa-palette"></i></div>
+            <div class="edu-content">
+              <h6>Дополнительная специализация</h6>
+              <p>«Руководитель детской студии изобразительного искусства»</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="icon-circle"><i class="fas fa-certificate"></i></div>
+            <div class="edu-content">
+              <h6>Квалификация</h6>
+              <p>Учитель начальных классов, руководитель детской студии изобразительного искусства</p>
+            </div>
+          </div>
+          <div class="row g-2 mt-1">
+            <div class="col-4">
+              <div class="stat-box">
+                <i class="fas fa-clock"></i>
+                <div class="number">20</div>
+                <div class="label">лет общий стаж</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-box">
+                <i class="fas fa-chalkboard"></i>
+                <div class="number">2</div>
+                <div class="label">года по специальности</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="stat-box">
+                <i class="fas fa-calendar"></i>
+                <div class="number">2002</div>
+                <div class="label">год окончания</div>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:8px;background:#f5ede0;border-radius:10px;padding:8px 12px;text-align:center;font-size:0.85rem;">
+            <i class="fas fa-school" style="color:var(--accent);"></i> Работаю учителем начальных классов в ГУО «Городьковская средняя школа»
+          </div>
+        </div>
+        
+        <!-- ===== СЛАЙД 7 - СВИДЕТЕЛЬСТВА О ПОВЫШЕНИИ КВАЛИФИКАЦИИ ===== -->
+        <div class="slide-pres" data-index="6">
+          <span class="section-label"><i class="fas fa-certificate me-1"></i> ПОВЫШЕНИЕ КВАЛИФИКАЦИИ</span>
+          <h6 style="color:var(--primary);font-weight:700;margin-bottom:8px;">Свидетельства о повышении квалификации</h6>
+          <table class="cert-table">
+            <thead>
+              <tr>
+                <th>Учреждение</th>
+                <th>Тема курсов</th>
+                <th style="white-space:nowrap;">Дата</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ГУО «Минский государственный областной ИПК и ПК»</td>
+                <td>Авторские курсы Н.И. Комоев «Современные подходы к организации изобразительной деятельности в ДУ»</td>
+                <td>26.09.2005</td>
+              </tr>
+              <tr>
+                <td>ГУО «Минский государственный областной ИПК и ПК»</td>
+                <td>Базовые курсы</td>
+                <td>04.05.2009</td>
+              </tr>
+              <tr>
+                <td>ГУО «Минский государственный областной ИПК и ПК»</td>
+                <td>Базовые курсы</td>
+                <td>07.09.2015</td>
+              </tr>
+              <tr>
+                <td>ГУО «Минский государственный областной ИПК и ПК»</td>
+                <td>Базовые курсы</td>
+                <td>10.03.2022</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <!-- ===== СЛАЙД 8 - ПЕДАГОГИЧЕСКОЕ КРЕДО ===== -->
+        <div class="slide-pres" data-index="7">
+          <span class="section-label"><i class="fas fa-heart me-1"></i> КРЕДО</span>
+          <div style="text-align:center;margin-top:15px;">
+            <div style="font-size:3rem;margin-bottom:15px;">🌸</div>
+            <div class="credo-block">
+              «Каждый ребёнок — маленький цветочек, и от того, с какой теплотой, добротой, усердием растить зависит, как раскроется этот цветок»
+              <small>— Моё педагогическое кредо</small>
+            </div>
+            <div style="margin-top:20px;background:#f5ede0;border-radius:14px;padding:15px;text-align:center;">
+              <div style="font-weight:700;color:var(--primary);">Садовская Анна Георгиевна</div>
+              <div style="font-size:0.85rem;color:#8B7A6A;">учитель начальных классов</div>
+              <div style="font-size:0.8rem;color:#8B7A6A;">ГУО «Городьковская средняя школа»</div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Навигация презентации -->
+      <div class="pres-nav">
+        <button class="nav-btn-pres" id="prevPres" title="Назад">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="dots-pres" id="dotsPres">
+          <button class="dot-pres active" data-index="0"></button>
+          <button class="dot-pres" data-index="1"></button>
+          <button class="dot-pres" data-index="2"></button>
+          <button class="dot-pres" data-index="3"></button>
+          <button class="dot-pres" data-index="4"></button>
+          <button class="dot-pres" data-index="5"></button>
+          <button class="dot-pres" data-index="6"></button>
+          <button class="dot-pres" data-index="7"></button>
+        </div>
+        <span class="counter-pres" id="counterPres">1 / 8</span>
+        <button class="nav-btn-pres" id="nextPres" title="Вперёд">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Достижения -->
+<section class="py-4">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-md-3 col-6">
+        <div class="info-card">
+          <i class="fas fa-child fa-3x mb-3" style="color: var(--accent);"></i>
+          <h3 class="h2 mb-0" style="color: var(--primary);">150+</h3>
+          <p class="text-muted mb-0">Выпускников</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="info-card">
+          <i class="fas fa-medal fa-3x mb-3" style="color: var(--accent);"></i>
+          <h3 class="h2 mb-0" style="color: var(--primary);">6</h3>
+          <p class="text-muted mb-0">Наград и грамот</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="info-card">
+          <i class="fas fa-book-open fa-3x mb-3" style="color: var(--accent);"></i>
+          <h3 class="h2 mb-0" style="color: var(--primary);">50+</h3>
+          <p class="text-muted mb-0">Методических разработок</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="info-card">
+          <i class="fas fa-calendar-alt fa-3x mb-3" style="color: var(--accent);"></i>
+          <h3 class="h2 mb-0" style="color: var(--primary);">22</h3>
+          <p class="text-muted mb-0">Года работы</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ресурсы: Родителям и Ученикам -->
+<section id="resources" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color: var(--primary); font-weight: 800;">
+      <i class="fas fa-link me-2"></i>Полезные ресурсы
+    </h2>
+    <div class="row g-4">
+      
+      <!-- Блок для родителей -->
+      <div class="col-md-6">
+        <div class="resource-block">
+          <div class="resource-icon">📋</div>
+          <h3>Родителям</h3>
+          <p>Уважаемые родители! Прошу вас уделить несколько минут и заполнить анкету. Ваши ответы помогут мне лучше узнать вашего ребёнка и сделать обучение более комфортным.</p>
+          <a href="https://forms.gle/uZ165ryaGKVyynE29" target="_blank" class="btn-resource">
+            <i class="fas fa-pen me-2"></i>Перейти к анкете
+          </a>
+          <div class="resource-footer">
+            <i class="fas fa-lock me-1"></i> Все ответы конфиденциальны
+          </div>
+        </div>
+      </div>
+      
+      <!-- Блок для учеников -->
+      <div class="col-md-6">
+        <div class="resource-block">
+          <div class="resource-icon">📚</div>
+          <h3>Ученикам</h3>
+          <p>Ребята! Здесь вы найдёте интересные материалы для подготовки к урокам, дополнительные задания и увлекательные презентации по разным темам.</p>
+          <a href="https://www.canva.com/design/DAHIhxSxfvY/rQg4PZ-I5INiBCoHmI-HSA/view?utm_content=DAHIhxSxfvY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd2bbfb1a60#3" target="_blank" class="btn-resource btn-resource-green">
+            <i class="fas fa-graduation-cap me-2"></i>Подготовка к урокам
+          </a>
+          <div class="resource-footer">
+            <i class="fas fa-star me-1"></i> Интересно и познавательно!
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Отзывы с 5 звездами -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color: var(--primary); font-weight: 800;">💬 Отзывы родителей</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Анна Георгиевна - прекрасный педагог! Ребёнок ходит в школу с удовольствием. Всегда находит подход к каждому ученику."</p>
+          <small class="text-muted">— Елена, мама ученицы 3 класса</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Огромное спасибо за индивидуальный подход и интересные уроки! Дочь полюбила математику благодаря Анне Георгиевне."</p>
+          <small class="text-muted">— Сергей, папа ученика</small>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Материалы с сайта очень помогают в домашних занятиях. Ребёнок с радостью выполняет задания."</p>
+          <small class="text-muted">— Наталья, мама первоклассника</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Контакты -->
+<section id="contacts" class="py-5">
+  <div class="container">
+    <div class="info-card">
+      <h2 class="info-title text-center mb-4"><i class="fas fa-address-card me-2"></i>Контакты</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-school fa-2x mb-2" style="color: var(--accent);"></i>
+          <p><strong>Городьковская средняя школа</strong><br>д. Городьки, ул. Школьная, 1</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-envelope fa-2x mb-2" style="color: var(--accent);"></i>
+          <p><strong>Email:</strong><br>sadowskieannadima@yandex.by</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <i class="fas fa-phone fa-2x mb-2" style="color: var(--accent);"></i>
+          <p><strong>Телефон:</strong><br>+375 (29) 123-45-67</p>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <a href="https://t.me/tqLrsETbZ" class="btn-primary-custom me-2"><i class="fab fa-telegram me-1"></i> Telegram</a>
+        <a href="#" class="btn-outline-custom"><i class="fab fa-vk me-1"></i> VK</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer-custom">
+  <div class="container text-center">
+    <p class="mb-2">© 2025 Садовская Анна Георгиевна - Учитель начальных классов</p>
+    <p class="mb-0 small">Городьковская средняя школа | 22 года педагогического стажа</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // ===== УПРАВЛЕНИЕ ПРЕЗЕНТАЦИЕЙ =====
+  let currentPres = 0;
+  const slidesPres = document.querySelectorAll('.slide-pres');
+  const dotsPres = document.querySelectorAll('.dot-pres');
+  const counterPres = document.getElementById('counterPres');
+  const prevPres = document.getElementById('prevPres');
+  const nextPres = document.getElementById('nextPres');
+  const totalPres = slidesPres.length;
+  
+  function goToPres(index) {
+    if (index < 0) index = 0;
+    if (index >= totalPres) index = totalPres - 1;
+    
+    slidesPres.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);
+    });
+    
+    dotsPres.forEach((dot, i) => {
+      dot.classList.toggle('active', i === index);
+    });
+    
+    counterPres.textContent = `${index + 1} / ${totalPres}`;
+    currentPres = index;
+    
+    prevPres.disabled = currentPres === 0;
+    nextPres.disabled = currentPres === totalPres - 1;
+  }
+  
+  prevPres.addEventListener('click', () => goToPres(currentPres - 1));
+  nextPres.addEventListener('click', () => goToPres(currentPres + 1));
+  
+  dotsPres.forEach((dot, index) => {
+    dot.addEventListener('click', () => goToPres(index));
+  });
+  
+  // Клавиатура
+  document.addEventListener('keydown', (e) => {
+    const aboutSection = document.getElementById('about');
+    const rect = aboutSection.getBoundingClientRect();
+    const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+    
+    if (isVisible) {
+      if (e.key === 'ArrowLeft') goToPres(currentPres - 1);
+      if (e.key === 'ArrowRight') goToPres(currentPres + 1);
+    }
+  });
+  
+  goToPres(0);
+</script>
+</body>
+</html>
